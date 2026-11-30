@@ -544,9 +544,23 @@
 }
 
 .part-section,
+.demo-section,
 .home-gallery {
   padding-block: clamp(46px, 6vw, 86px);
   border-top: 1px solid var(--line);
+}
+
+.demo-content {
+  --shell: 1000px;
+}
+
+.demo-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: clamp(21px, 3vw, 34px);
+  border-radius: clamp(12px, 1.5vw, 18px);
+  background: var(--charcoal);
 }
 
 .gallery-grid {

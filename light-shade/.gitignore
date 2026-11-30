@@ -13,9 +13,10 @@ dist
 dist-ssr
 *.local
 
-# Local hosting setup and original camera photos
+# Local hosting setup and original camera media
 /.openai/
 /public/IMG_*.jpeg
+/public/demo.MOV
 
 # Editor directories and files
 .vscode/*

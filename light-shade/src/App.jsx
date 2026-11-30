@@ -4,6 +4,8 @@ import topPhoto from './assets/split-shade-top.webp'
 import baseRender from './assets/split-shade-base-render.webp'
 import halvesRender from './assets/split-shade-halves-render.webp'
 import partsPhoto from './assets/split-shade-parts.webp'
+import demoVideo from './assets/split-shade-demo.mp4'
+import demoPoster from './assets/split-shade-demo-poster.webp'
 import { formatPrice, product } from './product'
 import './App.css'
 
@@ -135,6 +137,24 @@ function HomePage({ quantity, setQuantity, onBuy }) {
             </button>
           </div>
           <a className="text-link hero-guide-link" href={missionPath}>Explore our mission <Icon name="arrow" /></a>
+        </div>
+      </section>
+      <section className="demo-section" aria-labelledby="demo-title">
+        <div className="shell demo-content">
+          <h2 className="parts-title" id="demo-title">Split Shade demo</h2>
+          <video
+            className="demo-player"
+            aria-labelledby="demo-title"
+            width="1280"
+            height="720"
+            poster={demoPoster}
+            controls
+            playsInline
+            preload="none"
+          >
+            <source src={demoVideo} type="video/mp4" />
+            <a href={demoVideo}>Download the demo video</a>
+          </video>
         </div>
       </section>
       <section className="home-gallery" aria-labelledby="gallery-title">
